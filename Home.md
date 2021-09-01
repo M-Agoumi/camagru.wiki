@@ -1,0 +1,1 @@
+Camagru is a platform to share pictures, modify them, and enjoy them. but furthermore, it has seen the first creation of 'not named yet framework', so in this documentation, we will get to how can use this framework to its fullest potential.
